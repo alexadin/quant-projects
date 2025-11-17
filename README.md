@@ -1,1 +1,1 @@
-# quant-projects
+# Quant-Projects
